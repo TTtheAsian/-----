@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ant Colony Sim</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { background: #1a1a1a; display: flex; flex-direction: column; align-items: center; padding: 8px; font-family: sans-serif; color: #eee; }
+      #game-container { border: 2px solid #444; }
+      canvas { display: block; background: #2d4a2d; }
+      #hud { margin-top: 8px; display: flex; gap: 16px; align-items: center; }
+      button { padding: 6px 12px; cursor: pointer; background: #444; color: #eee; border: 1px solid #666; border-radius: 4px; }
+      button:hover { background: #555; }
+      button.active { background: #2a5a2a; }
+    </style>
+  </head>
+  <body>
+    <div id="game-container"></div>
+    <div id="hud">
+      <span>食物: <strong id="food-count">0</strong></span>
+      <span>工蟻: <strong id="worker-count">0</strong></span>
+      <span>兵蟻: <strong id="soldier-count">0</strong></span>
+      <span>幼蟲: <strong id="larva-count">0</strong></span>
+      <span>總蟻: <strong id="ant-count">0</strong></span>
+      <span>
+        <button id="btn-more-worker" type="button" title="新生產偏工蟻">↑工蟻</button>
+        <button id="btn-more-soldier" type="button" title="新生產偏兵蟻">↑兵蟻</button>
+      </span>
+      <span>
+        <button id="btn-pause" type="button">暫停</button>
+        <button id="btn-1x" type="button" class="active">1x</button>
+        <button id="btn-2x" type="button">2x</button>
+      </span>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

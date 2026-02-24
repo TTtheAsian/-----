@@ -1,0 +1,11 @@
+# Netlify 一鍵部署用（選用）
+# 在 netlify.com 匯入倉庫後會自動使用此設定
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
